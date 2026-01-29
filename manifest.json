@@ -1,0 +1,15 @@
+{
+    "manifest_version":3,
+    "name": "Smart Tab Manager",
+    "version":"1.0",
+    "description":"Filter, Select, Close & Bookmark Chrome Tabs",
+    "permissions":["tabs", "bookmarks"],
+    "icons":{
+        "16":"ico2.png",
+        "48":"icon2.png",
+        "128":"icon3.png"
+    },
+    "action":{
+        "default_popup": "popup.html"
+    }
+}

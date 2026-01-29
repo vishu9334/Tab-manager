@@ -1,0 +1,118 @@
+body {
+  font-family: "Courier New", monospace;
+  width: 300px;
+  padding: 12px;
+  background: linear-gradient(180deg, #000000, #020b02);
+  color: #00ff88;
+}
+
+/* Title */
+h3 {
+  margin: 0 0 10px;
+  text-align: center;
+  font-size: 15px;
+  color: #00ff88;
+  letter-spacing: 1px;
+  text-shadow: 0 0 6px rgba(0, 255, 136, 0.8);
+}
+
+/* Search input */
+input[type="text"] {
+  width: 100%;
+  padding: 6px;
+  margin-bottom: 8px;
+  background: #000;
+  border: 1px solid #00ff88;
+  border-radius: 4px;
+  color: #00ff88;
+  outline: none;
+  caret-color: #00ff88;
+  transition: box-shadow 0.2s ease;
+}
+
+input[type="text"]:focus {
+  box-shadow: 0 0 10px rgba(0, 255, 136, 0.7);
+}
+
+/* Select all */
+.select-all {
+  font-size: 12px;
+  margin-bottom: 8px;
+  display: block;
+  color: #66ffbb;
+}
+
+/* Buttons container */
+#buttons {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+/* Buttons */
+button {
+  flex: 1;
+  padding: 6px;
+  font-size: 12px;
+  cursor: pointer;
+  background: transparent;
+  border: 1px solid #00ff88;
+  border-radius: 4px;
+  color: #00ff88;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: background 0.15s ease, box-shadow 0.15s ease;
+}
+
+button:hover {
+  background: rgba(0, 255, 136, 0.1);
+  box-shadow: 0 0 10px rgba(0, 255, 136, 0.8);
+}
+
+button:active {
+  background: rgba(0, 255, 136, 0.2);
+}
+
+/* Tab list */
+ul {
+  list-style: none;
+  padding: 0;
+  max-height: 250px;
+  overflow-y: auto;
+}
+
+/* Scrollbar */
+ul::-webkit-scrollbar {
+  width: 6px;
+}
+
+ul::-webkit-scrollbar-thumb {
+  background: #00ff88;
+  box-shadow: 0 0 6px rgba(0, 255, 136, 0.9);
+}
+
+/* Each tab row */
+li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  margin-bottom: 6px;
+  padding: 5px;
+  border: 1px solid rgba(0, 255, 136, 0.25);
+  background: rgba(0, 0, 0, 0.6);
+  transition: box-shadow 0.2s ease, background 0.2s ease;
+}
+
+li:hover {
+  background: rgba(0, 255, 136, 0.08);
+  box-shadow: 0 0 8px rgba(0, 255, 136, 0.6);
+}
+
+/* Tab title */
+li span {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: #b6ffd9;
+}
